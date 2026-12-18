@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using these metadata.
+title: "ringtest: Ringtest"
+authors:
+- given-names: Ben
+  family-names: Serrien
+  affiliation: Research Institute for Nature and Forest (INBO)
+  orcid: 0000-0001-5542-997X
+keywords:
+- ringtest
+- ISO
+contact:
+- given-names: Ben
+  family-names: Serrien
+  affiliation: Research Institute for Nature and Forest (INBO)
+  orcid: 0000-0001-5542-997X
+doi: ~
+license: MIT
+repository-code: https://github.com/inbo/ringtest/
+type: software
+abstract: "An R package for the analysis of ringtests."
+version: 0.0.0

@@ -1,0 +1,13 @@
+citHeader("To cite `ringtest` in publications please use:")
+# begin citeme entry
+bibentry(
+  bibtype = "Manual",
+  title = "ringtest: Ringtest. Version 0.0.0",
+  author = c(person(given = "Ben", family = "Serrien")),
+  year = 2026,
+  url = "https://github.com/inbo/ringtest/",
+  abstract = "An R package for the analysis of ringtests.",
+  textVersion = "Serrien, Ben (2026) ringtest: Ringtest. Version 0.0.0. https://github.com/inbo/ringtest/",
+  keywords = "ringtest; ISO",
+)
+# end citeme entry

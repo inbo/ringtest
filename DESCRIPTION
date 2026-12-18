@@ -1,0 +1,19 @@
+Package: ringtest
+Title: Ringtest
+Version: 0.0.0
+Authors@R: c(
+    person("Ben", "Serrien", , "ben.serrien@inbo.be", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0001-5542-997X", affiliation = "Research Institute for Nature and Forest (INBO)")),
+    person("Research Institute for Nature and Forest (INBO)", , , "info@inbo.be", role = c("cph", "fnd", "pbl"),
+           comment = c(ROR = "00j54wy13"))
+  )
+Description: An R package for the analysis of ringtests.
+License: MIT + file LICENSE
+URL: https://github.com/inbo/ringtest
+BugReports: https://github.com/inbo/ringtest/issues
+Config/citeme/communities: inbo
+Config/citeme/keywords: ringtest; ISO
+Config/roxygen2/version: 8.1.2
+Encoding: UTF-8
+Language: en-GB
+Roxygen: list(markdown = TRUE)

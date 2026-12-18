@@ -1,0 +1,38 @@
+{
+  "title": "ringtest: Ringtest",
+  "version": "0.0.0",
+  "license": "MIT",
+  "upload_type": "software",
+  "description": "<p>An R package for the analysis of ringtests.<\/p>",
+  "keywords": [
+    "ringtest",
+    "ISO"
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "contributors": [
+    {
+      "name": "Serrien, Ben",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0001-5542-997X",
+      "type": "contactperson"
+    },
+    {
+      "name": "Research Institute for Nature and Forest (INBO)",
+      "type": "rightsholder"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Serrien, Ben",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0001-5542-997X"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "inbo"
+    }
+  ],
+  "publisher": "Research Institute for Nature and Forest (INBO)"
+}
